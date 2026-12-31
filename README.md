@@ -16,7 +16,7 @@ Flutter · Dart · Supabase Auth · Supabase Database · Supabase Storage · Ima
 
 ## Screenshots
 
-<img src="docs/screenshots/01-login.png" alt="Login" width="240"> <img src="docs/screenshots/02-sign-up.png" alt="Sign Up" width="240"> <img src="docs/screenshots/03-my-notes.png" alt="My Notes" width="240">
+<img src="docs/screenshots/note-01.jpg" alt="Login" width="240"> <img src="docs/screenshots/note-02.jpg" alt="Sign Up" width="240"> <img src="docs/screenshots/note-03.jpg" alt="My Notes" width="240">
 
 ## Project Structure
 
