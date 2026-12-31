@@ -18,9 +18,20 @@ Flutter · Dart · Supabase Auth · Supabase Database · Supabase Storage · Ima
 
 <img src="docs/screenshots/01-login.png" alt="Login" width="240"> <img src="docs/screenshots/02-sign-up.png" alt="Sign Up" width="240"> <img src="docs/screenshots/03-my-notes.png" alt="My Notes" width="240">
 
-## Demo
+## Project Structure
 
-[▶ Watch the demo video](docs/demo.mp4)
+```text
+lib/
+├── services/         # auth service and note service (Supabase calls)
+├── shared/           # reusable text, button, text-field and add-note widgets
+├── login_view.dart
+├── signup_view.dart
+├── home_view.dart    # notes list and note actions
+└── main.dart         # app entry point and Supabase initialisation
+```
+
+- **Backend:** Supabase Auth, Database and Storage, accessed through the service layer in `lib/services`.
+- **UI:** screens at the top level of `lib/`, with reusable components collected in `lib/shared`.
 
 ## Getting Started
 
